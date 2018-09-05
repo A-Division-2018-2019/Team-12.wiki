@@ -36,23 +36,275 @@ Reference
  
 Rapael’s Smart Glove is another device assisting those with dysfunctional hands to carry out their daily chores. It looks like a device emerging out from a sci-fi film. 
 
-**Objective  **
+**Objective**
 
 The objective of this glove 
 * •	Retrain the specific muscles to perform daily tasks again. 
+
 * •	Cutting meat or vegetables. 
-**Functions **
+
+**Functions**
+
 •	The rapael Smart glove follows hand motions, measuring the slightest movements in hand with accelerometer and bending sensors.
-**Components **
+
+**Components**
+
 •	The Bending Sensor is a variable resistor that changes as it is bent. 
+
 •	The sensor is a 9-axis movement & position sensor that consists of 3 acceleration channels, 3 angular rate channels and 3 magnetic field channels that measures wrist movements.
-Working
+
+**Working**
+
 •	They are connected to a computer system which can accurately compute the amount of individual finger movements.
-**Constraints **
+
+**Constraints**
+
 •	The  Rapael glove manufacturer Neofect quoted the price of this glove to be $15,000.
 
 **Reference**
+
 [3]. https://www.neofect.com/en/product/rapael/
+
+### PROSTHETICS
+**OBJECTIVES**
+Although prosthetics have been to the rescue of those without hands , they were not too acceptable due to some drawbacks such as their heavy weight, immobility
+ the researches and developments being carried out in this sector is rapid.
+ 
+**FUNCTIONS**
+The prosthetic has many features like accurate gripping, precise control etc.
+
+**CONSTRAINTS**
+Fingers are not moveable and the weight of the hand should be less than 1.5kg and the cost of it is more than 3 lakh which is not affordable by all
+
+**REFERENCE**
+
+(4). https://binged.it/2N6EBG5 
+
+(5).https://www.youtube.com/watch?v=GgWdNOMbBeg 
+
+(6).http://www.brainrobotics.com
+
+## LEGS
+
+### JOY STICK DRIVEN CAR
+
+**Objective**
+
+Person overcomes Muscular Dystrophy and drives a car which consists of joystick system for steering, requiring minimal hand movement, shares his experience in a video with CBC NEWS 
+
+**Functions**
+
+The working of the Joystick based Driving system can be understood by the journal from IRJET. 
+
+**Constraints**
+
+It costs $7400  and should be trained in using this joy stick driven car
+
+**REFERENCE**
+
+[7]. https://irjet.net/archives/V4/i3/IRJET-V4I3381.pdf
+
+[8]. https://www.youtube.com/watch?v=bnqCMtvylmM&feature=youtu.be
+
+### STAIR CLIMBING WHEELCHAIR
+
+This step climbing wheel chair was invented all the way back in 2001. Due to its high price it was not able to leave a mark in the market although now it is abck with Toyota’s aid.
+
+This was invented by Segway inventor Dean Kameran. This has the ability to raise upto eye-level climb the stairs in its standing configuration.
+
+**Objective**
+
+ The objective of Power wheelchairs is to overcoming environmental barriers, such as uneven terrain, curbs, or stairs
+
+**Working**
+
+ * The developed step-climbing wheelchair device consists of manual wheels with casters for moving around and a rotary-legs mechanism that is capable of climbing steps.
+
+*  The wheelchair also has a passive mechanism for posture transition to shift the center of gravity of the person between the desired positions for planar locomotion and step-climbing.
+
+**Functions **
+
+* The stair climbing wheel chair is a power wheelchair designed for stair-climbing. 
+
+* When the climbing function is switched on, it allows the chair to clear obstacles up to 20cm in height (ex, curbs) and to climb up or down stairs.
+
+**Constrains **
+
+* Need electric power to charge battery.
+
+*   It works with limited weight and chair climbs the stair backwards.
+
+**Reference**
+
+[9].https://youtu.be/MBQvEJJBY-A
+
+### Assist-Mi
+
+This is an app for disabled users who need assistance with small tasks that can vary from picking up something at a grocery store or get a ride. It is based in the UK currently, but has hopes to expand globally.
+
+ **Objective**
+
+This is an app for disabled users who need assistance with small tasks that can vary from picking up something at a grocery store or get a ride. 
+
+**Working**
+
+Assist-Mi uses a unique, patented combination of simple to use ‘Smart’ location-based technologies and two-way messaging, so service providers can anticipate an individual’s arrival and requests for assistance and purchasing goods and services can all be made, acknowledged and actioned in real-time. 
+
+**Function**
+
+Communication between the user and the service provider when requesting assistance is possible through this app. It alerts the service provider to the users’ imminent arrival. Also allowing the service provider to tailor the assistance to suit the individual.
+
+**Constrains **
+
+The assist-Mi is a app which is assessable  through only Smartphone’s and the service cannot benefit the people who are unaware of the use of Smartphone
+  
+**Reference**
+
+[10].http://achievementcenteroftexas.org/2017/10/18/physical-disabilities-tools/
+
+## NERVOUS SYSTEM
+
+### EXOSKELETON FOR HUMAN PERFORMANCE AUGMENTATION
+
+Human augmentation is generally used to refer to technologies that enhance human productivity or capability, or that somehow add to the human body. A student of our own institute designed an exoskeleton that could enhance the human muscular performance.
+
+ An Exoskeleton is defined as an active mechanical device that forms the outer framework of the human body to enhance the performance of an able-bodied wearer.
+
+**Objectives:**
+ 
+•	The exoskeleton should have capability of augmenting human performance.
+ 
+•	The Exoskeleton designed has to bear maximum of the payload along with its self-weight. 
+
+•	The Exoskeleton to be designed has to be ergonomically sound and has to impart minimal reactions on human body. 
+
+**Constraints:**
+
+•	The exoskeleton should be highly anthropomorphic i.e. it follows the human body during basic movements such as walking, running etc.
+
+•	Understanding the biomechanics of human body.
+
+•	A maximum percentage reduction of payload coming on to the human body should be about 75%.
+
+**Functions:**
+
+•	The Exoskeleton should perform the task of lifting and transporting loads.
+
+•	It follows the human body during basic movements such as walking, running etc.
+
+•	The Exoskeleton should successfully sustain a maximum payload of 15 kg without causing any adverse effect on the wearer.
+
+**Reference:**
+
+[11]. -http://www.kscst.iisc.ernet.in/spp/37_series/spp37s/synopsis_exhibition/179_37S0158.pdf
+
+## LIFTWARE
+
+**Objectives:**
+
+* Liftware Steady is designed to help people with hand tremor, which may be related to Parkinson's disease or essential tremor, eat more easily. 
+
+* Liftware Level — A computerized handle that keeps its attachments level for those with limited hand or arm mobility, which may be associated with cerebral palsy, spinal cord injury, Huntington's disease, or post-stroke deficits, eat more easily.
+
+* Liftware electronically stabilizes so the attached utensil shakes 70%* less than hand.
+
+**Components:**
+
+Advanced sensors, motors, and an onboard computer work to actively detect and counteract tremor, rechargeable battery,(Battery lasts for at least one hour of continuous use (approximately 3 meals) on a single charge).
+A stabilizing handle, a soup spoon attachment, an everyday spoon attachment, a fork attachment, and a spork attachment.
+
+**Function:**
+
+* The stabilizing handle in Liftware Steady contains sensors that detect hand motion and a small onboard computer that distinguishes unwanted tremor from the intended movement of the hand.
+
+*  To stabilize the utensil, the computer directs two motors in the handle to move the utensil attachment in the opposite direction of any detected tremor.
+
+* Liftware Level uses electronic motion-stabilizing technology to keep utensil level, regardless of how hand or arm twists, bends, or moves. The leveling handle contains sensors that detect changes from the intended movement of the hand in 3 dimensions.
+
+*  To level the utensil, the computer directs two motors in the handle to bend the flexible gray joint, keeping the attachment at the right angle.
+
+**Constraints:**
+
+* Price of the utensil is Rs.15670/-
+
+* The attachment of the utensil to the stabilizing handle is such that only the utensil bends detecting the tremor, perpendicularly.
+
+**Observations:**
+
+Liftware is a smart device aiding those who suffer from sicknesses causing hand tremors, post stroke deficits. But this device is of no help to those people with a dysfunctional hand or amputed wrist or hand.
+
+**References: **
+[12]. https://www.liftware.com/intl/us/level
+
+ ### SMART BLIND STICK
+ 
+**Objectives**
+
+•	To help blind to move around .
+
+•	It is foldable and can be carried easily
+
+**Functions**
+
+Detect barriers on his way alert him by 2 ways vibration motor which speed increases when the distance decreases and voice alert told him the distance between him and the barrier. 
+
+**Constraints **
+
+It costs more than Rs4000 
+
+**Reference**
+
+[13]. https://www.slideshare.net/ahmedmaawad/smart-blind-stick-book
+A journal by: Prof. Mohamed Abdel-Azim, Eng. Ahmed Shabaan, Eng. Mohamed Gamal, Eng. Eman Ashraf.
+
+[14]. 6-https://www.bing.com/images/search?view=detailV2&ccid=%2FzxsfQZO&id=38985E5D25E0005EF36E586D711F8FB6973AC590&thid=OIP._zxsfQZOtOqWtb3B-g4PBAHaHe&mediaurl=https%3A%2F%2Fqph.ec.quoracdn.net%2Fmain-qimg-e3d5321884f2fb717d32d69fbbe0f6bd-c&exph=535&expw=530&q=smart+blindstick+working&simid=608023782307856510&selectedindex=6&ajaxhist=0&insmi=m_
+
+#  DIRECT SOLUTIONS
+
+## LEG LIFTER STRIPE
+
+### About the product: [1]
+
+Maintaining independence, the Vive leg lifter strap allows weak or injured legs to be safely repositioned. Perfect for those suffering from arthritis or recovering from surgery or injuries, the strap helps to reposition a leg on a wheelchair, on a bed or even lift a leg up into a vehicle.
+
+**Functions:**
+
+**Easily Maneuver Weak or Injured Legs-**
+
+Whether recovering from a leg or hip injury, hip surgery or suffering from arthritis, the leg lifter strap allows the affected leg to easily be maneuvered into place. Useful for safely repositioning the leg on a bed, wheelchair, or even lifting up the leg in a vehicle.
+
+**Increases Mobility-**
+
+Perfect for physical therapy or occupational therapy, the rigid leg lifter strap safely increases mobility after hip replacement surgery. Durably constructed, the leg lifter strap has an internal aluminum rod that is rigid enough to handle leg casts with ease.
+
+**Large Leg Loops-**
+
+Designed to ensure the foot does not slip, the rigid foot loop is large enough to accommodate any size foot, with or without shoes and also accommodates casts. The rigid loop allows the foot to easily be positioned without bending over for additional convenience.
+
+### Cost: $14.99
+
+**Reference:**
+
+[15]. https://www.amazon.com/Leg-Lifter-Strap-Vive-Replacement/dp/B01IPXWBCI/ref=sr_1_43_a_it?ie=UTF8&qid=1535868403&sr=8-43&keywords=products+for+disabled+adults
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
