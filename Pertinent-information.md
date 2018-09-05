@@ -287,9 +287,81 @@ Designed to ensure the foot does not slip, the rigid foot loop is large enough t
 
 [15]. https://www.amazon.com/Leg-Lifter-Strap-Vive-Replacement/dp/B01IPXWBCI/ref=sr_1_43_a_it?ie=UTF8&qid=1535868403&sr=8-43&keywords=products+for+disabled+adults
 
+## WHEEL CHAIR
+
+### About the product –
+
+Flip-back, desk-length arms make it easy to navigate under tables | Elevating leg rests enhance comfort and remove easily. Breathable nylon upholstery is soft and comfortable. Premium welds ensure reliability and durability. Smooth-rolling mag wheels with low-maintenance flat-free tires; foot-powered movement with 2” seat-height adjustments (hemi-height)
+
+**Functions-**
+
+Weighing in at only 31.5 pounds, this super lightweight model is strong, compact and extra comfortable.
+
+ Built to travel over almost any surface, it features a durable nylon seat. Swing away foot and leg rests make it easy to get in and out of the wheelchair. 
+
+Elevating leg rests let the user raise and extend the leg position to help prevent swelling, relieve pressure and enhance comfort.
+
+### Cost: $284.64 
+
+**References:**
+
+[16]https://www.amazon.com/dp/B000K6UU5O/ref=sspa_dk_detail_1?psc=1&pd_rd_i=B000K6UU5O&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=a54d13fc-b8a1-4ce8-b285-d77489a09cf6&pf_rd_r=BJ1H3Q59WJQ04MT987NJ&pd_rd_wg=yMRzM&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&pd_rd_w=t8PeB&pf_rd_i=desktop-dp-sims&pd_rd_r=c8e3f406-ae7c-11e8-96dd-777fa7fb2507
+
+## PORTABLE HAND CONROLLED CAR SYSTEM 
+
+**About the product - **
+* the hand controls a 1001 it’s a very affordable and easy to use hand control.it was designed to be used on automatic transmission vehicles by any driver who suffers any lower extremity disability
+
+* no special tools required to install or uninstall the system
+
+* strong and lightweight aluminum
+
+* adjustable length
+
+* our hand control a 1001 are easy to install and remove on most automatic vehicles
+
+**Functions -**
+
+push to brake, thumb for gas control
+
+left hand use or right hand use our hand control a 1001 comes with a adjustable strap to support the unit to the steering wheel column
+
+### cost -$155.00
+
+## TREMOR REDUSING UTENSIL
 
 
+Adaptive Silverware for Elderly, Arthritis, Weakness, Kitchen Aid for Eating with Good Grip for Limited Muscle 
+Control.
 
+**About the product –**
+
+Eating assistance utensils, Ideal for people with limited or low muscle control and shaking hands, including the elderly, handicapped, and disabled. Extra-large weighted grip large handles are ideal for those who struggle with dexterity issues and come with a built-in stand so when you sit them down on the table it won’t make the table or utensil dirty.
+
+**Functions -**
+
+Prevents shaky hands from affecting ability to eat independently, making mealtime easier for those with limited grip, weak hands and weak wrists, limited mobility, and trouble with functional movement
+
+### Cost –
+The set costs about $27.50 
+
+## Harmar Summit Indoor AC Powered Straight Stair Lift
+
+**About the device:**
+
+Whether due to an injury or illness, age or ability, the thought of getting up and down a staircase becomes more challenging. Innovative engineering and design from a trusted manufacturer – Harmar– will give you the confidence and freedom to go where you want, when you want, in your home, whenever you want.
+
+**Functions:**
+
+The Summit SL350AC straight stair lift adjusts  to your needs with three different settings for the  backrest and footrest that can be adjusted to two  heights for your utmost custom comfort
+
+Harmar’s SL350AC Stair Lift is engineered with a carriage that is pre-installed on a short section of the durable extruded aluminum track. The backrest has three different settings, and the fold-up footrest adjusts to two different heights for the utmost in custom comfort. The spacious, wide seat features thick padding and attractive upholstery.
+
+### Cost: US $2,195.00
+
+**Reference:**
+
+[19]https://www.ebay.com/itm/Harmar-Summit-SL350AC-Indoor-AC-Powered-Straight-Stair-Lift-2019-Model/192604023406?epid=1503930682&hash=item2cd8182a6e:g:3bwAAOSw1ktbUf-9
 
 
 
