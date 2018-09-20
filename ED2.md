@@ -6,16 +6,27 @@ Design a device to help people with challenges at sight and walking .the device 
 
 
 # Task 2.3: Functional Structure (Write detailed system sub functions for each usecase.
-|Usecase 1   |      Subfunctions list |                 
+|Use case 1| Sub functions list |
+|--|--|
+|Detection of obstacles|1.Detect the obstacle 
+| |2.Calculate the distance
+| |3.Transmit signals to feedback unit |
+ 
+|Use case 2 |  Sub functions list |
+|--|--|
+|Alerting the user|1.Input signal from sensor
+| |2.Vary intensity of feedback depending upon distance
+| |3.Give the feedback|
 
-           |                |
- Usecase 2  |  Subfunctions list   |
+|Use case 3 |Sub functions list|
+|--|--|
+|Supporting upright movement|1.Bear body weight
+| |2.Stand stiff and still|
 
-         |                 |
-
-Usecase 3|Subfunctions list|
-
-          |                 |
+|Use case 4| Sub functions list|
+|--|--|
+|Mechanical support|1.Remain in appropriate position|
+| |Helping in mobility|
 # Task 2.4: List the inputs, outputs of the system and represent black box model 
 
 |Inputs      |    Outputs    |
