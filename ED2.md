@@ -9,7 +9,7 @@ Design a device to help people with challenges at sight and walking .the device 
 |Usecase 1   |      Subfunctions list |                 
 
            |                |
-Usecase 2   |  Subfunctions list   |
+ Usecase 2  |  Subfunctions list   |
 
          |                 |
 
