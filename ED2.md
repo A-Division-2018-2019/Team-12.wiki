@@ -38,10 +38,10 @@ Inputs                                    |    Outputs                          
 
 Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
 
-Function	|Mean 1          |     Mean 2  |     Mean  3 | Mean 4      |
-1. Obstacle  detection   | IR sensor      | Ultrasonicsensor  | Proclivitysensor    |Capacitive Sensor |
+|Function	|Mean 1          |     Mean 2  |     Mean  3 | Mean 4      |
+|1. Obstacle  detection   | IR sensor      | Ultrasonicsensor  | Proclivitysensor  |Capacitive Sensor |
 
-2. Alerting the user  |Sound  | LED         | Vibration     |               |
+|2. Alerting the user  |Sound  | LED         | Vibration     |               |
 
 
 # Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
