@@ -1,0 +1,1 @@
+(C:\Users\Anukrat\Downloads\Pliio-techique)
