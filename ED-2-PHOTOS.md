@@ -1,1 +1,1 @@
-(C:\Users\Anukrat\Downloads\Pliio-techique)
+photos for ED2 are
