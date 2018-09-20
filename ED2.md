@@ -26,7 +26,7 @@ Design a device to help people with challenges at sight and walking .the device 
 |Use case 4| Sub functions list|
 |--|--|
 |Mechanical support|1.Remain in appropriate position|
-| |Helping in mobility|
+| |2.Helping in mobility|
 # Task 2.4: List the inputs, outputs of the system and represent black box model 
 
 |Inputs      |    Outputs    |
