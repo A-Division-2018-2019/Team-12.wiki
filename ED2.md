@@ -18,13 +18,11 @@ Usecase 3|Subfunctions list|
           |                 |
 # Task 2.4: List the inputs, outputs of the system and represent black box model 
 
-Inputs                                    |    Outputs                                       |
-
-1. Energy (Source of electrical energy)   |   1.Energy (Mechanical motion, sound ,vibration) |
-
-2. Material                              | 2. Material                                      |
-
-3. Data (Signals from sensors)           | 3. Data                                           |
+|Inputs      |    Outputs    |
+|--|--|
+|1. Energy (Source of electrical energy)   |   1.Energy (Mechanical motion, sound ,vibration) |
+|2. Material                              | 2. Material   |
+|3. Data (Signals from sensors)           | 3. Data                                           |
 
 
 
@@ -38,9 +36,9 @@ Inputs                                    |    Outputs                          
 
 Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
 
-|Function	|Mean 1          |     Mean 2  |     Mean  3 | Mean 4      |
-|1. Obstacle  detection   | IR sensor      | Ultrasonicsensor  | Proclivitysensor  |Capacitive Sensor |
-
+| Function |  Mean 1     |    Mean 2  |   Mean  3 | Mean 4      |
+|----|----|----|----|----|
+| 1. Obstacle  detection  | IR sensor | Ultrasonicsensor | Proclivitysensor  |Capacitive Sensor |
 |2. Alerting the user  |Sound  | LED         | Vibration     |               |
 
 
