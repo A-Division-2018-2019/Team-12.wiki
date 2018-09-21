@@ -1,6 +1,6 @@
 # Task 2.1: For the chosen need statement, write the problem definition 
 
-Design a device to help people with challenges at sight and walking .the device should be easily wearable .cost of the device should not exceed 3000-4000 rupees. the device should                                                           the device should be able to maintain balance and stability and assist in upright movement .the features of the device should include detection of obstacles and alert the user about the same . it should be able to provide mechanical support for the user during walking.
+Design a device to help people with challenges at sight and walking .The device should be easily wearable .Cost of the device should not exceed 3000-4000 rupees. The device should                                                           the device should be able to maintain balance and stability and assist in upright movement .The features of the device should include detection of obstacles and alert the user about the same . It should be able to provide mechanical support for the user during walking.
 
 # Task 2.2: Write Use case diagram to represent the above system.
 
@@ -55,7 +55,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 | Function |  Mean 1     |    Mean 2  |   Mean  3 | Mean 4      |
 |----|----|----|----|----|
-| 1. Obstacle  detection  | IR sensor | Ultrasonicsensor | Proclivitysensor  |Capacitive Sensor |
+| 1. Obstacle  detection  | IR sensor | Ultrasonic sensor | Proximity sensor  |Capacitive Sensor |
 |2. Alerting the user  |Sound  | LED         | Vibration     |               |
 |3. Assist Upright movement |	Crutches |	Wheelchair |	Prosthetics |
 
