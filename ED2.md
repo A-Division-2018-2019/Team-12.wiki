@@ -11,7 +11,7 @@ Design a device to help people with challenges at sight and walking .The device 
 
 
 
-# Task 2.3: Functional Structure (Write detailed system sub functions for each usecase.
+# Task 2.3: Functional Structure (Write detailed system sub functions for each usecase).
 |Use case 1| Sub functions list |
 |--|--|
 |Detection of obstacles|1.Detect the obstacle 
@@ -60,7 +60,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 |3. Assist Upright movement |	Crutches |	Wheelchair |	Prosthetics |
 
 
-# Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+# Task 2.7: In the above table draw the selection path showing the concepts Draw the five conceptual models below.
 
 
 ## Concept 1
