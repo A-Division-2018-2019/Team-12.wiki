@@ -4,6 +4,12 @@ Design a device to help people with challenges at sight and walking .the device 
 
 # Task 2.2: Write Use case diagram to represent the above system.
 
+![whatsapp image 2018-09-20 at 11 57 28 pm](https://user-images.githubusercontent.com/42434191/45852720-d00eb380-bd5e-11e8-890e-342d2a9f8ecd.jpeg)
+
+![whatsapp image 2018-09-20 at 11 57 29 pm 1](https://user-images.githubusercontent.com/42434191/45852745-fa607100-bd5e-11e8-8439-f52dfb3e30ef.jpeg)
+
+
+
 
 # Task 2.3: Functional Structure (Write detailed system sub functions for each usecase.
 |Use case 1| Sub functions list |
@@ -39,7 +45,7 @@ Design a device to help people with challenges at sight and walking .the device 
 
 
 # Task 2.5: Write the glass box representation of the above system
-
+![whatsapp image 2018-09-20 at 11 57 29 pm](https://user-images.githubusercontent.com/42434191/45852760-19f79980-bd5f-11e8-9d2b-efc0bde8c6cc.jpeg)
 
 
 # Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
@@ -51,6 +57,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 |----|----|----|----|----|
 | 1. Obstacle  detection  | IR sensor | Ultrasonicsensor | Proclivitysensor  |Capacitive Sensor |
 |2. Alerting the user  |Sound  | LED         | Vibration     |               |
+|3. Assist Upright movement |	Crutches |	Wheelchair |	Prosthetics |
 
 
 # Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
