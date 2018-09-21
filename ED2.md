@@ -1,6 +1,6 @@
 # Task 2.1: For the chosen need statement, write the problem definition 
 
-Design a device to help people with challenges at sight and walking .The device should be easily wearable .Cost of the device should not exceed 3000-4000 rupees. The device should                                                           the device should be able to maintain balance and stability and assist in upright movement .The features of the device should include detection of obstacles and alert the user about the same . It should be able to provide mechanical support for the user during walking.
+Design a device to help people with challenges at sight and walking .The device should be easily wearable .Cost of the device should not exceed 3000-4000 rupees. The device should be able to maintain balance and stability and assist in upright movement.The features of the device should include detection of obstacles and alert the user about the same . It should be able to provide mechanical support for the user during walking.
 
 # Task 2.2: Write Use case diagram to represent the above system.
 
