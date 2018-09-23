@@ -36,11 +36,10 @@ Description-
 
 
 ### Below are the identified and prioritised objective.
-1. Balance and safety
-2. Improved mobility
-3. Obstacle detection
-4. Cost
-5. Comfort
+1. Obstacle detection
+2. Balance and safety
+3. Cost
+4. Comfort
 
 
 ## Weightage for assigned objective
@@ -48,11 +47,10 @@ Description-
 
 |Objective|Weightage|
 |-|-|
-|Balance and safety| ? |
-|Improved mobility|?|
-|Obstacle detection|?|
-|Cost|?|
-|Comfort|?|
+|Obstacle detection|9|
+|Balance and safety| 8 |
+|Cost|6|
+|Comfort|5|
 
 
 
@@ -60,6 +58,14 @@ Description-
 
 |OBJECTIVE | Design 1|Design 2| Design 3| Design 4 |Design 5|
 |--|--|--|--|--|--|
+|Obstacle detection (9)|0|Datum|0|0|0|
+|Balance and safety (8)|++|Datum|+|-|--|
+|Cost (6)|--|Datum|++|--|++|
+|Comfort (5)|++|Datum|0|-|+|
+|+|26|0|20|0|17|
+|-|12|0|0|25|16|
+|Total|14|0|20|-25|1|
+
 
 
 
