@@ -2,14 +2,14 @@
 Device which will improve mobility of  people with disability of eyes and legs. Below are the concept designed
 
 ### Design 1
-
+Image -
 
 
 Description-Wheelchair
 
 ### Design 2
 
-Image -Image -![whatsapp image 2018-09-20 at 10 41 51 pm](https://user-images.githubusercontent.com/42434191/45853105-fc2b3400-bd60-11e8-8293-8dc5b3b6e4c3.jpeg)
+Image -![whatsapp image 2018-09-20 at 10 41 51 pm](https://user-images.githubusercontent.com/42434191/45853105-fc2b3400-bd60-11e8-8293-8dc5b3b6e4c3.jpeg)
 
 Description-cap
 
