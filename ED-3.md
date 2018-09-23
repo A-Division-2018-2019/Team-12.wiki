@@ -15,7 +15,7 @@ Description-cap
 
 ### Design 3
 
-Image-![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
+Image- ![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
 
 Description-Crutches
 
@@ -29,8 +29,7 @@ Description-Prosthetic leg
 
 ### Design 5
 
-Image -![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
-
+Image - ![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
 Description-Leg lifter strap
 
 
