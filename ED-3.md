@@ -5,33 +5,33 @@ Device which will improve mobility of  people with disability of eyes and legs. 
 
 Image -
 
-Description-
+Description-Wheelchair
 
 ### Design 2
 
 Image -
 
-Description-
+Description-cap
 
 ### Design 3
 
 Image-
 
-Description-
+Description-Crutches
 
 
 ### Design 4
 
 Image-
 
-Description-
+Description-Prosthetic leg
 
 
 ### Design 5
 
 Image -
 
-Description-
+Description-Leg lifter strap
 
 
 
