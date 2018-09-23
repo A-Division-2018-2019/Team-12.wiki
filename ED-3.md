@@ -3,33 +3,33 @@ Device which will improve mobility of  people with disability of eyes and legs. 
 
 ### Design 1
 
-Image -
+
 
 Description-Wheelchair
 
 ### Design 2
 
-Image -
+Image -Image -![whatsapp image 2018-09-20 at 10 41 51 pm](https://user-images.githubusercontent.com/42434191/45853105-fc2b3400-bd60-11e8-8293-8dc5b3b6e4c3.jpeg)
 
 Description-cap
 
 ### Design 3
 
-Image-
+Image-![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
 
 Description-Crutches
 
 
 ### Design 4
 
-Image-
+Image-![whatsapp image 2018-09-20 at 9 22 48 pm](https://user-images.githubusercontent.com/42434191/45853097-f46b8f80-bd60-11e8-9b53-f7bbb0977788.jpeg)
 
 Description-Prosthetic leg
 
 
 ### Design 5
 
-Image -
+Image -![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
 
 Description-Leg lifter strap
 
