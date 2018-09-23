@@ -37,7 +37,7 @@ Description-
 
 ### Below are the identified and prioritised objective.
 1. Obstacle detection
-2. Balance and safety
+2. Balance and stability
 3. Cost
 4. Comfort
 
@@ -59,7 +59,7 @@ Description-
 |OBJECTIVE | Design 1|Design 2| Design 3| Design 4 |Design 5|
 |--|--|--|--|--|--|
 |Obstacle detection (9)|0|Datum|0|0|0|
-|Balance and safety (8)|++|Datum|+|-|--|
+|Balance and stability (8)|++|Datum|+|-|--|
 |Cost (6)|--|Datum|++|--|++|
 |Comfort (5)|++|Datum|0|-|+|
 |+|26|0|20|0|17|
