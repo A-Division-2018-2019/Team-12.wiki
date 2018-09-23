@@ -35,4 +35,12 @@ Description-
 
 
 
+### Below are the identified and prioritised objective.
+1. Balance and safety
+2. Obstacle detection
+3. Cost
+4. Comfort
+
+
+
 
