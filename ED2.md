@@ -69,7 +69,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 ## Concept 2
 
-![whatsapp image 2018-09-20 at 10 41 51 pm](https://user-images.githubusercontent.com/42434191/45853105-fc2b3400-bd60-11e8-8293-8dc5b3b6e4c3.jpeg)
+![img-20180923-wa0030](https://user-images.githubusercontent.com/42434191/45928704-a378b880-bf65-11e8-933b-2a4a211f7d3b.jpg)
 
 
 ## Concept 3
