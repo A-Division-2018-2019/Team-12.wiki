@@ -74,13 +74,12 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 ## Concept 3
 
-![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
+![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
 
 ## Concept 4
 
 ![whatsapp image 2018-09-20 at 9 22 48 pm](https://user-images.githubusercontent.com/42434191/45853097-f46b8f80-bd60-11e8-9b53-f7bbb0977788.jpeg)
 ## Concept 5
 
-![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
-
+![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
 
