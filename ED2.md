@@ -4,10 +4,16 @@ Design a device to help people with challenges at sight and walking .The device 
 
 # Task 2.2: Write Use case diagram to represent the above system.
 
-![whatsapp image 2018-09-20 at 11 57 28 pm](https://user-images.githubusercontent.com/42434191/45852720-d00eb380-bd5e-11e8-890e-342d2a9f8ecd.jpeg)
 
-![whatsapp image 2018-09-20 at 11 57 29 pm 1](https://user-images.githubusercontent.com/42434191/45852745-fa607100-bd5e-11e8-8439-f52dfb3e30ef.jpeg)
+![use case 1](https://user-images.githubusercontent.com/42434191/45966704-7dc4df80-c049-11e8-9063-6f883781d49d.PNG)
 
+ 
+![use case 2](https://user-images.githubusercontent.com/42434191/45966772-b2d13200-c049-11e8-84d1-945e6e9d26c7.PNG)
+
+
+![use case 3](https://user-images.githubusercontent.com/42434191/45966786-bebcf400-c049-11e8-8aa6-5719849cb86b.PNG)
+
+![use case 4](https://user-images.githubusercontent.com/42434191/45966818-d4cab480-c049-11e8-898f-253574179fac.PNG)
 
 
 
