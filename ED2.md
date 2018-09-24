@@ -56,7 +56,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 | Function |  Mean 1     |    Mean 2  |   Mean  3 | Mean 4      |
 |----|----|----|----|----|
 | 1. Obstacle  detection  | IR sensor | Ultrasonic sensor | Proximity sensor  |Capacitive Sensor |
-|2. Alerting the user  |Sound  | LED         | Vibration     |               |
+|2. Alerting the user  |Sound  | LED         | Vibrators    |               |
 |3. Assist Upright movement |	Crutches |	Wheelchair |	Prosthetics |
 
 
@@ -64,34 +64,23 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 
 ## Concept 1
-
 ![whatsapp image 2018-09-20 at 9 21 29 pm](https://user-images.githubusercontent.com/42434191/45853053-c8500e80-bd60-11e8-91b8-786a2f337a45.jpeg)
-
 
 
 ## Concept 2
 
-![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
-
-
-
-
-
+![whatsapp image 2018-09-20 at 10 41 51 pm](https://user-images.githubusercontent.com/42434191/45853105-fc2b3400-bd60-11e8-8293-8dc5b3b6e4c3.jpeg)
 
 
 ## Concept 3
 
 ![whatsapp image 2018-09-20 at 9 19 34 pm](https://user-images.githubusercontent.com/42434191/45853069-dc940b80-bd60-11e8-978a-a2f6633d457a.jpeg)
 
-
 ## Concept 4
 
 ![whatsapp image 2018-09-20 at 9 22 48 pm](https://user-images.githubusercontent.com/42434191/45853097-f46b8f80-bd60-11e8-9b53-f7bbb0977788.jpeg)
-
 ## Concept 5
 
-![img-20180923-wa0030](https://user-images.githubusercontent.com/42434191/45928704-a378b880-bf65-11e8-933b-2a4a211f7d3b.jpg)
-
-
+![whatsapp image 2018-09-20 at 9 19 36 pm](https://user-images.githubusercontent.com/42434191/45853061-d1d97680-bd60-11e8-81e1-a2ad86ff309f.jpeg)
 
 
