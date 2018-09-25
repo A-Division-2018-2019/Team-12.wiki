@@ -33,6 +33,7 @@ Reference
 # THE EXISITING SOLUTIONS FOR AIDING PHYSICALLY DISABLED:
 ## HAND
 ### RAPAEL SMART GLOVE
+![rapel smart glove](https://user-images.githubusercontent.com/42368000/46029174-5553e880-c110-11e8-924a-f16e5c5b4da2.jpg)
  
 Rapael’s Smart Glove is another device assisting those with dysfunctional hands to carry out their daily chores. It looks like a device emerging out from a sci-fi film. 
 
@@ -66,6 +67,7 @@ The objective of this glove
 [3]. https://www.neofect.com/en/product/rapael/
 
 ### PROSTHETICS
+![prosthetic hand](https://user-images.githubusercontent.com/42368000/46029188-5d138d00-c110-11e8-91d7-3564db466d41.png)
 **OBJECTIVES**
 Although prosthetics have been to the rescue of those without hands , they were not too acceptable due to some drawbacks such as their heavy weight, immobility
  the researches and developments being carried out in this sector is rapid.
@@ -107,6 +109,7 @@ It costs $7400  and should be trained in using this joy stick driven car
 [8]. https://www.youtube.com/watch?v=bnqCMtvylmM&feature=youtu.be
 
 ### STAIR CLIMBING WHEELCHAIR
+
 
 This step climbing wheel chair was invented all the way back in 2001. Due to its high price it was not able to leave a mark in the market although now it is abck with Toyota’s aid.
 
@@ -165,6 +168,7 @@ The assist-Mi is a app which is assessable  through only Smartphone’s and the 
 ## NERVOUS SYSTEM
 
 ### EXOSKELETON FOR HUMAN PERFORMANCE AUGMENTATION
+![exo](https://user-images.githubusercontent.com/42368000/46029228-7288b700-c110-11e8-93d4-704577d30944.jpg)
 
 Human augmentation is generally used to refer to technologies that enhance human productivity or capability, or that somehow add to the human body. A student of our own institute designed an exoskeleton that could enhance the human muscular performance.
 
@@ -237,6 +241,7 @@ Liftware is a smart device aiding those who suffer from sicknesses causing hand 
 [12]. https://www.liftware.com/intl/us/level
 
  ### SMART BLIND STICK
+![smart blind stick](https://user-images.githubusercontent.com/42368000/46029234-774d6b00-c110-11e8-8cec-db5b1e6460c7.png)
  
 **Objectives**
 
