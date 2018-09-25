@@ -2,8 +2,8 @@
 People with special needs or Divyangs need assistance for their day-to-day activities like eating, buttoning the shirt, combing, wearing shoes, drinking. Design a way to help such people to carry out their day-to-day activities without assistance of another person. Your solution should concentrate on the ease & comfort of the user.
 # LITERATURE SURVEY
 ## DISABILITY
- https://www.google.co.in/search?![Figure 1: Disability Logo[1]](Wikipedia https://www.google.co.in/search?)
-
+![disability](https://user-images.githubusercontent.com/42368000/46028719-f8a3fe00-c10e-11e8-83df-6847e8eba713.png)
+ 
 Disability can be defined as an impairment that can be physical, mental or of any other form. This can limit a person’s one or more major life activities. It can be either acquired during birth or in the due course of life.
 Disability is an umbrella term, covering impairments, activity limitations, and participation restrictions. An impairment is a problem in body function or structure; an activity limitation is a difficulty encountered by an individual in executing a task or action; while a participation restriction is a problem experienced by an individual in involvement in life situations. Disability is thus not just a health problem. It is a complex phenomenon, reflecting the interaction between features of a person’s body and features of the society in which he or she lives[2].
 — World Health Organization, Disabilities
