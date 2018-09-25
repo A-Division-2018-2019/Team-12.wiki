@@ -89,6 +89,7 @@ Fingers are not moveable and the weight of the hand should be less than 1.5kg an
 ## LEGS
 
 ### JOY STICK DRIVEN CAR
+![capture](https://user-images.githubusercontent.com/42368000/46029263-8b916800-c110-11e8-9961-ea661871247c.PNG)
 
 **Objective**
 
@@ -267,6 +268,7 @@ A journal by: Prof. Mohamed Abdel-Azim, Eng. Ahmed Shabaan, Eng. Mohamed Gamal, 
 #  DIRECT SOLUTIONS
 
 ## LEG LIFTER STRIPE
+![leg lifter strap](https://user-images.githubusercontent.com/42368000/46029255-87654a80-c110-11e8-9ffe-c1a58a379f5b.jpg)
 
 ### About the product: [1]
 
@@ -293,6 +295,7 @@ Designed to ensure the foot does not slip, the rigid foot loop is large enough t
 [15]. https://www.amazon.com/Leg-Lifter-Strap-Vive-Replacement/dp/B01IPXWBCI/ref=sr_1_43_a_it?ie=UTF8&qid=1535868403&sr=8-43&keywords=products+for+disabled+adults
 
 ## WHEEL CHAIR
+![wheelchair](https://user-images.githubusercontent.com/42368000/46029238-7c121f00-c110-11e8-8e5d-ad5a9d1b85df.jpg)
 
 ### About the product –
 
@@ -314,6 +317,7 @@ Elevating leg rests let the user raise and extend the leg position to help preve
 
 ## PORTABLE HAND CONROLLED CAR SYSTEM 
 
+
 **About the product - **
 * the hand controls a 1001 it’s a very affordable and easy to use hand control.it was designed to be used on automatic transmission vehicles by any driver who suffers any lower extremity disability
 
@@ -334,6 +338,7 @@ left hand use or right hand use our hand control a 1001 comes with a adjustable 
 ### cost -$155.00
 
 ## TREMOR REDUSING UTENSIL
+![trimer reducing](https://user-images.githubusercontent.com/42368000/46029248-7fa5a600-c110-11e8-9596-f67b1a06c5b8.jpg)
 
 
 Adaptive Silverware for Elderly, Arthritis, Weakness, Kitchen Aid for Eating with Good Grip for Limited Muscle 
@@ -351,6 +356,7 @@ Prevents shaky hands from affecting ability to eat independently, making mealtim
 The set costs about $27.50 
 
 ## Harmar Summit Indoor AC Powered Straight Stair Lift
+![straight stair lift](https://user-images.githubusercontent.com/42368000/46029252-83392d00-c110-11e8-8968-25471efa53ec.jpg)
 
 **About the device:**
 
