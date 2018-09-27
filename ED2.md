@@ -32,8 +32,9 @@ Design a device to help people with challenges at sight and walking. The device 
 
 |Use case 3 |Sub functions list|
 |--|--|
-|Supporting upright movement|1.Bear body weight
-| |2.Stand stiff and still|
+|Supporting upright movement|1. Placing under armpit|
+| |2.Device stands still|
+| |3.Positions the user upright|
 
 |Use case 4| Sub functions list|
 |--|--|
