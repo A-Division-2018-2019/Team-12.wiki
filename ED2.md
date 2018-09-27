@@ -40,7 +40,7 @@ Design a device to help people with challenges at sight and walking. The device 
 |--|--|
 |Automatic mobility|1. Receive the input from switch |
 | |2. Start the motor|
-| |3. Rotate the wheels|
+| |3. Move the wheels|
 # Task 2.4: List the inputs, outputs of the system and represent black box model 
 
 |Inputs      |    Outputs    |
