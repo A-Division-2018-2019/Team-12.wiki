@@ -10,7 +10,8 @@ Design a device to help people with challenges at sight and walking. The device 
 ![use case 2](https://user-images.githubusercontent.com/42434191/45966772-b2d13200-c049-11e8-84d1-945e6e9d26c7.PNG)
 
 
-![use case 3](https://user-images.githubusercontent.com/42434191/45966786-bebcf400-c049-11e8-8aa6-5719849cb86b.PNG)
+![changed](https://user-images.githubusercontent.com/42434191/46183102-f39ca580-c2ec-11e8-8c27-3ed7ae3a9987.PNG)
+
 
 ![use case final](https://user-images.githubusercontent.com/42434191/46066296-f931a880-c191-11e8-9cfb-49781ad3f5a4.PNG)
 
