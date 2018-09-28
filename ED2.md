@@ -54,8 +54,7 @@ Design a device to help people with challenges at sight and walking. The device 
 
 
 # Task 2.5: Write the glass box representation of the above system
-![whatsapp image 2018-09-20 at 11 57 29 pm](https://user-images.githubusercontent.com/42434191/45852760-19f79980-bd5f-11e8-9d2b-efc0bde8c6cc.jpeg)
-
+![capture3](https://user-images.githubusercontent.com/42368000/46183990-2183e900-c2f1-11e8-9b0c-f36a6410d1e9.PNG)
 
 # Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
 
