@@ -66,6 +66,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 | 1. Obstacle  detection  | IR sensor | Ultrasonic sensor | Proximity sensor  |Capacitive Sensor |
 |2. Alerting the user  |Sound  | LED         | Vibrators    |               |
 |3. Assist Upright movement |	Crutches |	Wheelchair |	Prosthetics |
+|4. Automatic mobility | Dc motor | Permanent magnet dc motor |	Brushless dc motor |
 
 
 # Task 2.7: In the above table draw the selection path showing the concepts Draw the five conceptual models below.
