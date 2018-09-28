@@ -60,7 +60,7 @@ Design a device to help people with challenges at sight and walking. The device 
 # Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
 
 
-Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
+
 
 | Function |  Mean 1     |    Mean 2  |   Mean  3 | Mean 4      |
 |----|----|----|----|----|
