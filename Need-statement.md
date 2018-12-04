@@ -1,0 +1,1 @@
+People with special needs or Divyangs need assistance for their day-to-day activities like eating, buttoning the shirt, combing, wearing shoes, drinking. Design a way to help such people to carry out their day-to-day activities without assistance of another person. Your solution should concentrate on the ease & comfort of the user.
