@@ -32,3 +32,6 @@ The circuit connections were made & the sensors interfaced for obstacle detectio
 c.	Sprint testing
 Test plan: Included testing for obstacle detection & audio feedback.
 Various obstacles were kept & the device took opposite direction turns on encountering any & also the buzzer beeped accordingly.
+
+![image](https://user-images.githubusercontent.com/42368000/49488944-d34e1180-f86e-11e8-838e-bd2fa393f0d4.png)
+
