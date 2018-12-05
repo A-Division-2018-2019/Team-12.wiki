@@ -91,6 +91,15 @@ Description-Leg lifter strap
 |    |	Comfort	|+|	For those with dysfunctional legs it is quit comfortable to walk with these straps. |
 
 
+![fs](https://user-images.githubusercontent.com/42368000/49489265-2d9ba200-f870-11e8-855d-130164135cca.PNG)
+
+![cl](https://user-images.githubusercontent.com/42368000/49489267-2f656580-f870-11e8-9e87-c66364f998bb.PNG)
+
+![ch](https://user-images.githubusercontent.com/42368000/49489268-312f2900-f870-11e8-9aa0-d0aa88820281.PNG)
+
+
+
+
 
 
 
