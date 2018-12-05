@@ -1,6 +1,6 @@
 # Task 2.1: For the chosen need statement, write the problem definition 
 
-Design a device to help people with challenges at sight and walking. The device should be easily usable. It should be able to maintain balance and stability and assist upright movement. The features of the device should include detection of obstacles and alert the user, also the user must be able to move automatically. It should be able to provide mechanical support for the user during walking. Cost of the device should not exceed 5000-6000 rupees, the device can move only on plain terrain.
+Design a device to help children of age group 6-15 years with challenges at sight and walking. The device should be easily usable. It should be able to maintain balance and stability and assist upright movement. The features of the device should include detection of obstacles and alert the user, also the user must be able to move automatically. It should be able to provide mechanical support for the user during walking. Cost of the device should not exceed 5000-6000 rupees, the device can move only on plain terrain and can bear a maximum weight of 25 kgs.
 # Task 2.2: Write Use case diagram to represent the above system.
 
 
