@@ -14,6 +14,7 @@ Assistive Technology is a generic term for devices and modifications (for a pers
 
 A physical disability is a limitation on a person's physical functioning, mobility, dexterity or stamina. Other physical disabilities include impairments which limit other facets of daily living, such as respiratory disorders, blindness, epilepsy and sleep disorders.
 Mobility impairment includes physical defects, including upper or lower limb loss or impairment, poor manual dexterity, and damage to one or multiple organs of the body. Disability in mobility can be a congenital or acquired problem or a consequence of disease. People who have a broken skeletal structure also fall into this category. Visual impairment is another type of physical impairment. Hearing loss is a partial or total inability to hear.
+
 2.	Intellectual disability:
 
 Intellectual disability (ID), also known as general learning disability, & mental retardation (MR), is a generalized neurodevelopmental disorder characterized by significantly impaired intellectual and adaptive functioning.
