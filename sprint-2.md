@@ -12,6 +12,9 @@ i.	Flow chart
 
 b.	Sprint building
 
+![image](https://user-images.githubusercontent.com/42368000/49488742-ea403400-f86d-11e8-9381-42c7967a9877.png)
+
+
 ![image](https://user-images.githubusercontent.com/42368000/49488712-d72d6400-f86d-11e8-9940-c1e4641118c8.png)
 
 
