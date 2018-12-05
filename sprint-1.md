@@ -7,6 +7,8 @@ Sub-system identified:
 2.	Supporting upright movement
 i.	Flow chart
        ![flow](https://user-images.githubusercontent.com/42368000/49486991-8bc38780-f866-11e8-9c5a-0b6dec6e0bf4.PNG)
+
+
 b.	Sprint building
 
 
