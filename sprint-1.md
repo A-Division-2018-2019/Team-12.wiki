@@ -8,7 +8,8 @@ Sub-system identified:
 
 i.	Flow chart
 
-    ![flow](https://user-images.githubusercontent.com/42368000/49486991-8bc38780-f866-11e8-9c5a-0b6dec6e0bf4.PNG)
+  ![flow](https://user-images.githubusercontent.com/42368000/49493912-db647c00-f883-11e8-8747-5be33cf0b0ed.PNG)
+
 
 ii BOD
     ![s1](https://user-images.githubusercontent.com/42434191/49493252-6f811400-f881-11e8-8353-7469c3e145b9.PNG)
