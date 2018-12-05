@@ -1,4 +1,5 @@
 Sprint 2
+
 a.	Sprint planning
 
 Sub-system identified:
