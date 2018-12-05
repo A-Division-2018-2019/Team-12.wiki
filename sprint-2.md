@@ -9,3 +9,13 @@ i.	Flow chart
 
 ![flow 2](https://user-images.githubusercontent.com/42368000/49488306-0d69e400-f86c-11e8-8100-4dcd618d3701.PNG)
 
+
+b.	Sprint building
+
+
+
+The circuit connections were made & the sensors interfaced for obstacle detection & alerting the user through a buzzer.
+
+c.	Sprint testing
+Test plan: Included testing for obstacle detection & audio feedback.
+Various obstacles were kept & the device took opposite direction turns on encountering any & also the buzzer beeped accordingly.
