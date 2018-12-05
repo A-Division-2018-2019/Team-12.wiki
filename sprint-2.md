@@ -11,6 +11,12 @@ i.	Flow chart
 ![flow 2](https://user-images.githubusercontent.com/42368000/49488306-0d69e400-f86c-11e8-8100-4dcd618d3701.PNG)
 
 
+ii BOD
+
+
+![s2](https://user-images.githubusercontent.com/42434191/49493253-714ad780-f881-11e8-8ac5-abcf1bda06d1.PNG)
+
+
 b.	Sprint building
 
 ![image](https://user-images.githubusercontent.com/42368000/49488742-ea403400-f86d-11e8-9381-42c7967a9877.png)
