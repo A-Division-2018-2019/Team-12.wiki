@@ -12,6 +12,7 @@ i.	Flow chart
 
 b.	Sprint building
 
+![image](https://user-images.githubusercontent.com/42368000/49488352-4d30cb80-f86c-11e8-9f83-ad85d3f40201.png)
 
 
 The circuit connections were made & the sensors interfaced for obstacle detection & alerting the user through a buzzer.
