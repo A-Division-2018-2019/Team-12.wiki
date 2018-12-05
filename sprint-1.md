@@ -7,5 +7,15 @@ Sub-system identified:
 2.	Supporting upright movement
 i.	Flow chart
        ![flow](https://user-images.githubusercontent.com/42368000/49486991-8bc38780-f866-11e8-9c5a-0b6dec6e0bf4.PNG)
+b.	Sprint building
+
+
+For the sprint 1 the chassis of the device was built comprising of a base for standing & a supporting framework along with attachment of motors & wheels.
+
+c.	Sprint Testing
+Test plan: Included weight & mobility testing.  
+A 30 kg weighing person was mounted on it & the device was checked for its durability. 
+ 
+
 
    
