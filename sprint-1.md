@@ -18,7 +18,7 @@ b.	Sprint building
 ![image](https://user-images.githubusercontent.com/42368000/49487859-51f48000-f86a-11e8-8061-28d15103ba31.png)
 
 
-    ![image](https://user-images.githubusercontent.com/42368000/49488073-2faf3200-f86b-11e8-964b-0342249ae016.png)
+  ![image](https://user-images.githubusercontent.com/42368000/49488073-2faf3200-f86b-11e8-964b-0342249ae016.png)
 
 
 
